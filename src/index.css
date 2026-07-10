@@ -1,0 +1,52 @@
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #111111;
+  --bg-card: #161616;
+  --border-color: #facc15;
+  --border-hover: #ffffff;
+  --color-primary: #facc15;
+  --color-primary-hover: #fef08a;
+  --color-success: #22c55e;
+  --text-primary: #ffffff;
+  --text-secondary: #fbbf24;
+  --shadow-glow: none;
+}
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Courier New', monospace;
+  margin: 0;
+  border-top: 10px solid #facc15;
+}
+input, select, textarea {
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 12px;
+  border-radius: 0px;
+  width: 100%;
+  font-family: inherit;
+}
+button {
+  background: #facc15;
+  color: #000000;
+  border: 2px solid #000000;
+  padding: 12px 24px;
+  border-radius: 0px;
+  cursor: pointer;
+  width: 100%;
+  font-family: inherit;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+button:hover {
+  background: #fef08a;
+}
+.glass-panel {
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: 0px;
+  padding: 24px;
+}
